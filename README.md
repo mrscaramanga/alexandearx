@@ -4,8 +4,6 @@ Website profil publik minimalis untuk menampilkan profil, kumpulan tautan dan tu
 
 🌐 **Live Demo:** https://mrscaramanga.github.io/alexandearx/
 
-[![Trakteer](https://img.shields.io/badge/Trakteer-Support%20Guna%20Cendol-red?style=for-the-badge&logo=trakteer)](https://teer.id/ghostya)
-
 ---
 
 ## Fitur

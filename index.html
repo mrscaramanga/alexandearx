@@ -11,33 +11,24 @@
             box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
         }
 		body {
+		  background: black;
 		  margin: 0;
 		  padding: 40px 20px 60px 20px;
 		  color: #f8fafc;
 		  min-height: 100vh;
 		  display: flex;
 		  justify-content: center;
-		  align-items: flex-start;
-		  background-color: black;
+		  align-items: flex-start; 
 		  position: relative;
-		}
-		body::before {
-		  content: '';
-		  position: fixed;  
-		  top: 0;
-		  left: 0;
-		  width: 100vw;
-		  height: 100vh;
-		  background-image: 
-			linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)),
-			url('https://images.unsplash.com/photo-1523855043329-725c08ea99bd?q=80&w=870&auto=format&fit=crop');
-		  background-repeat: no-repeat;
-		  background-position: center;
-		  background-size: cover;
-		  backdrop-filter: blur(4px); 
-		  z-index: -1; 
-		  transform: translateZ(0); 
-		}
+		  background-image:
+			radial-gradient(1px 1px at 15% 25%, white 90%, transparent),
+			radial-gradient(1px 1px at 75% 15%, white 90%, transparent),
+			radial-gradient(2px 2px at 45% 65%, #a9caff 90%, transparent),
+			radial-gradient(1px 1px at 85% 80%, white 90%, transparent),
+			radial-gradient(1px 1px at 30% 85%, #c6aaff 90%, transparent),
+			radial-gradient(2px 2px at 65% 45%, white 90%, transparent);
+		  background-size: 350px 350px; 
+		} 
         .container { 
             width: 100%;
             max-width: 640px;
@@ -223,11 +214,35 @@
 			height: auto;        
 			display: block;       
 			margin: 15px auto;
-        }
+        } 
+		.glow {
+		  position: fixed;
+		  border-radius: 50%;
+		  filter: blur(100px);
+		  pointer-events: none;
+		  mix-blend-mode: screen;
+		}
+		.glow-one {
+		  width: 550px;
+		  height: 350px;
+		  background: rgba(100, 45, 190, .23);
+		  top: 5%;
+		  left: 20%;
+		  transform: rotate(-30deg);
+		}
+		.glow-two {
+		  width: 500px;
+		  height: 400px;
+		  background: rgba(25, 90, 190, .22);
+		  bottom: -10%;
+		  right: 15%;
+		} 
     </style>
 </head>
-<body>
+<body> 
     <div class="container"> 
+	<div class="glow glow-one"></div>
+    <div class="glow glow-two"></div> 
         <img src="img/rbyalexandearx1.png" alt="Profile" class="profile-img">
         <h2>R Al Fath</h2>
         <h1>Alexandearx | Wangsa Guna</h1>
@@ -314,7 +329,7 @@
 					<div class="read-body">
 						<p><b>Quiet Kindness:</b></br>I was waiting for someone outside a store when I saw a woman walking down the street. At first, I thought she was just out for a stroll, but then I noticed she was carrying a jar of cat food. She called out to a few stray cats and began feeding them. They looked so happy. It was such a heartwarming sight.</p>
 						<p><b>Between Heart & Brain:</b>
-						<p>1. The Heart’s “Second Brain”</br>It’s already mentioned above. The heart has its own network of neurons, sometimes called the “heart brain”, which allows it to process information and communicate with the brain. It can influence emotional and physical states, even without direct input from the brain. The extent of its autonomy and decision-making abilities is still not fully understood.</p>
+						<p>1. The Heart’s “Second Brain”</br>The heart has its own network of neurons, sometimes called the “heart brain”, which allows it to process information and communicate with the brain. It can influence emotional and physical states, even without direct input from the brain. The extent of its autonomy and decision-making abilities is still not fully understood.</p>
 						<p>2. The Heart’s Connection to Emotions</br>For centuries, cultures have linked the heart to emotions, especially love and compassion. While modern science confirms that the heart responds to emotional stimuli, the exact mechanisms by which emotions influence the heart are still being studied. The way the heart physically reacts to emotions (such as excitement or stress) through changes in heart rate, rhythm, and blood pressure adds to the mystery.</p>
 						<p>3. Heart Transplants and Cellular Memory</br>A strange phenomenon reported by some heart transplant recipients suggests that they may acquire memories or traits of the donor, referred to as cellular memory. There are stories of recipients suddenly developing new interests, tastes, or even emotional changes that resemble the donor’s life. The science behind this is unclear, and it remains a topic of speculation.</p>
 						<p>4. The Heart’s Unexplained Rhythm</br>The heart’s natural rhythm is controlled by the sinus node (the heart’s pacemaker), but how the heart develops its precise electrical pattern and why it is so finely tuned remains somewhat mysterious. While scientists understand the basics, there are still gaps in our knowledge about how the heart’s electrical system ensures perfect synchronization and how irregularities can lead to arrhythmias.</p>
@@ -323,7 +338,7 @@
 						<p>7. The Heart’s Endurance and Lifespan</br>The human heart beats approximately 100,000 times a day without rest, pumping blood throughout the body for an entire lifetime. The exact mechanisms that allow the heart to continue functioning efficiently for decades, despite its immense workload are still a subject of intense study.</p>
 						<p>8. Test in Life</br>Keeping the heart “alive” amidst the onslaught of harsh life realities is the greatest challenge as well as the real test in life. The world often offers disappointment, betrayal, and tedious routines, which can gradually make the heart dull, cold, or even numb. However, a living heart does not mean a heart free from wounds, but rather one that remains capable of feeling empathy, maintaining integrity, and finding hope in the midst of failure.</p></p>
 					</div>
-				</details>
+				</details> 
                 <details>
                     <summary>A Decade in Mystery</summary>
                     <div class="read-body"> 
@@ -355,7 +370,7 @@
                 </details>
             </div>
         </div>
-    </div>
+    </div> 
     <script>
         function switchTab(tabName) {
             document.querySelectorAll('.tab-content').forEach(tab => {
